@@ -1,4 +1,4 @@
-const TELEFONO = "573156535855"; 
+const TELEFONO = "+573156535855"; 
 const TELEFONO_LLAMADAS = "+573156535855"; 
 
 const productos = [
