@@ -1,5 +1,5 @@
-const TELEFONO = "+57 3156535855"; 
-const TELEFONO_LLAMADAS = "+57 3156535855"; 
+const TELEFONO = "+573156535855"; 
+const TELEFONO_LLAMADAS = "+573156535855"; 
 
 const productos = [
   {
